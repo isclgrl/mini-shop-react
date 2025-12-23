@@ -32,12 +32,6 @@ Este proyecto va más allá del diseño visual, implementando lógica de program
 * **Estilos:** Tailwind CSS v3
 * **Build Tool:** Vite
 
-## 📂 Estructura del Proyecto
-
-El código está organizado siguiendo buenas prácticas de arquitectura:
-
-src/ ├── components/ # Bloques reutilizables (ProductList, etc.) ├── context/ # Lógica del Estado Global (CartContext) ├── layout/ # Estructuras fijas (Navbar) ├── pages/ # Vistas principales (Home, CartPage) └── main.jsx # Punto de entrada (Provider)
-
 
 ## 👤 Autor
 
